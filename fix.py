@@ -1,0 +1,5 @@
+content=open('src/main.py','r').read()
+content=content.replace('cv2.namedWindow(window_name, cv2.WINDOW_NORMAL)','cv2.namedWindow(window_name, cv2.WINDOW_NORMAL)
+    cv2.setWindowProperty(window_name, cv2.WND_PROP_FULLSCREEN, cv2.WINDOW_FULLSCREEN)')
+open('src/main.py','w').write(content)
+print(" Done!\)
